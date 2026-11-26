@@ -116,9 +116,9 @@ class AnalyzeDisp(object):
             else:
                 μfit = self.rM_fit
                 shift = ind0 - ind_master
-            # print(shift)
+            print(shift)
             μfit  = [rm-shift for rm in μfit]
-            # print(μfit)
+            print(μfit)
             M = np.arange(ind0+μfit[0],
                           ind0+μfit[1]+1,
                           dtype=int)
