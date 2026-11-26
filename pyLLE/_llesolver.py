@@ -342,7 +342,7 @@ class LLEsolver(object):
             self._sim["mu_sim"] = [self._sim["mu_sim"][0], self._sim["mu_sim"][1] + 1]
             print(
                 "μ_sim = [{:.0f} {:.0f}]".format(
-                    self._sim["mu_sim"][0], self._sim["mu_sim"[1]]
+                    self._sim["mu_sim"][0], self._sim["mu_sim"][1]
                 )
             )
 
