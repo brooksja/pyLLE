@@ -807,10 +807,10 @@ class LLEsolver(object):
             perc_str = " {}%".format(perc)
             line = "Computing LLE [" + pgrs + width + "]" + perc_str
             if conv_err:
-                line = line + " /!\ Convergence issue"
+                line = line + r" /!\ Convergence issue"
                 if self._debug:
                     self._logger.info(
-                        "LLEsovler.SolveTemporal", "/!\ Convergence issue"
+                        "LLEsovler.SolveTemporal", r"/!\ Convergence issue"
                     )
             length = len(line)
             return line, length, pgrs, tb_up
