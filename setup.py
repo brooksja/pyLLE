@@ -23,7 +23,7 @@ class MyInstall(install):
 
 
 setup(name='pyLLE',
-      version='4.1.2',
+      version='4.1.2.1',
       description='LLE Solver',
       url='https://github.com/gregmoille/pyLLE',
       author='Greg Moille',
