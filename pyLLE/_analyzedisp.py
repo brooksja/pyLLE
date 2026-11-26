@@ -116,13 +116,13 @@ class AnalyzeDisp(object):
             else:
                 μfit = self.rM_fit
                 shift = ind0 - ind_master
-            print(shift,ind0)
+            
             μfit  = [rm-shift for rm in μfit]
-            print(μfit)
+            
             M = np.arange(ind0+μfit[0],
                           ind0+μfit[1]+1,
                           dtype=int)
-            print(M)
+            
             μselect = np.arange(μfit[0],μfit[1]+1, dtype=int)
             assert M[0] >= 0, 'Left range for mode order not correct'
             assert M[-1] <= self.rM.size, 'Right range for mode order not correct'
