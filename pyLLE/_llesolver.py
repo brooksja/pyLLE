@@ -1170,9 +1170,9 @@ class LLEsolver(object):
         if not pyType == "jupyter" or do_matplotlib:
             fig, ax = plt.subplots()
             if which.lower() == "all":
-                ax.plot(x, self.sol.Pcav)
-                ax.plot(x, self.sol.Pwg)
-                ax.plot(x, self.sol.Pcomb)
+                ax.plot(x, self.sol.Pcav,label='Cavity')
+                ax.plot(x, self.sol.Pwg,label='Waveguide')
+                ax.plot(x, self.sol.Pcomb,label='Comb')
 
             if which.lower() == "comb":
                 ax.plot(x, self.sol.Pcomb)
