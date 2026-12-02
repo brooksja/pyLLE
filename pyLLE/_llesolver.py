@@ -1306,7 +1306,7 @@ class LLEsolver(object):
         freq = self.sol.freq # Change from Python dict key as sol is a _dic2struct
 
         τ = np.linspace(-0.5, 0.5, freq.size) * tR
-        U = np.abs(self.sol["Acav"][:, ind]) ** 2
+        U = np.abs(self.sol.Acav[:, ind]) ** 2
 
         self.fasttime = {"U": U, "tau": τ}
         if not pyType == "jupyter" or do_matplotlib:
@@ -1314,8 +1314,8 @@ class LLEsolver(object):
             ax.plot(τ * 1e12, U / U.max())
             ax.set_xlabel("Time (ps)")
             ax.set_ylabel("Soliton Energy (a.u)")
-            if not pyType == "jupyter":
-                f.show()
+#            if not pyType == "jupyter":
+#                f.show()
             fig = f
         else:
             trace0 = go.Scatter(x=τ * 1e12, y=U, mode="lines")
