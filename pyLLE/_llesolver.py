@@ -1303,7 +1303,7 @@ class LLEsolver(object):
         """
 
         tR = 2 * np.pi * self._res["R"] * self._res["ng"] / self._c0
-        freq = self.sol["freq"]
+        freq = self.sol.freq # Change from Python dict key as sol is a _dic2struct
 
         τ = np.linspace(-0.5, 0.5, freq.size) * tR
         U = np.abs(self.sol["Acav"][:, ind]) ** 2
