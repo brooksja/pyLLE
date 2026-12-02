@@ -1161,7 +1161,7 @@ class LLEsolver(object):
         """ """
         tr = []
         if xaxis.lower() == "steps":
-            x = np.linspace(0, 999, 1000)
+            x = np.arange(self._sim['num_probe']) #np.linspace(0, 999, 1000)
             xlabel = "LLE steps"
         elif xaxis.lower() == "detuning":
             x = 1e-9 * self._sol["detuning"] / (2 * np.pi)
